@@ -1,7 +1,5 @@
 Welcome to the WaykiChain wiki!
 
-FAQ:
-
 | Question | Answer |
 |---|---|
 | 共识机制 | DPOS |
