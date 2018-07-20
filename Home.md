@@ -19,3 +19,4 @@ Welcome to the WaykiChain wiki!
 | 支持运行模式| mainnet, testnet |
 |How to run the program in background?| ```$./coind -datadir=. -daemon &``` |
 
+[[WaykiChain.conf]]
