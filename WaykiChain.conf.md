@@ -1,3 +1,4 @@
+````
 rpcuser=waykichain
 rpcpassword=admin
 blockminsize=1000
