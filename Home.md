@@ -3,7 +3,7 @@ Welcome to the WaykiChain wiki!
 | Question | Answer |
 |---|---|
 | 共识机制 | DPOS |
-| 出块速度 | 10 s/block |
+| 出块速度 | 10 sec/block |
 | 是否产生孤块 | Yes |
 | 确认次数 | 12 |
 | Coinbase Maturity | ? | 
@@ -16,7 +16,6 @@ Welcome to the WaykiChain wiki!
 |特点技术 | 分片/侧链/跨链/零知识证明/智能合约 |
 |ERC20:WICC换币比例 | 1:1 |
 |合约充值| 支持，但是需要理解使用场景 |
-| | |
-|How to run the program in background?| $./coind -datadir=. -daemon & |
-| | |
+| 支持运行模式| mainnet, testnet |
+|How to run the program in background?| ```$./coind -datadir=. -daemon &``` |
 
