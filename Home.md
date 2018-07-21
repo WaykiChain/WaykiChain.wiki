@@ -11,7 +11,7 @@ Welcome to the WaykiChain wiki!
 | Token precision | 8 |
 | 交易模型 | ETH account模型|
 | 交易类型 | 1:1交易，多重签名？|
-| 失败交易是否上链？| No， 手续费被全部扣掉？ |
+| 失败交易是否上链？| No， 手续费全部返回 |
 | 分红机制 | 有：|
 |特点技术 | 分片/侧链/跨链/零知识证明/智能合约 |
 |ERC20 : WICC换币比例 | 1:1 |
