@@ -1,4 +1,5 @@
-Welcome to the WaykiChain wiki!
+* 欢迎来到维基链知识百科
+* Welcome to the WaykiChain wiki!
 
 |中文版Wiki|English Wiki|
 |---|---|
@@ -7,4 +8,3 @@ Welcome to the WaykiChain wiki!
 | [[如何运行WaykiChain节点程序]] | [[How to run WaykiChain core program]]|
 
 
-[[WaykiChain.conf]]
