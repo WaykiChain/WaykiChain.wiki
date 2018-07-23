@@ -23,5 +23,5 @@ sudo apt-get install libdb4.8-dev libdb4.8++-dev
 ### 常见问题和解决方案
 |问题|解决方案|
 |---|---|
-|如果遇到 ```warning: #warning _FORTIFY_SOURCE requires compiling with optimization (-O) [-Wcpp]```|修改 ./Makefile 和 ./src/Makefile， 找到```CC = gcc``` 修改为改为： ```CC = gcc  -std=gnu++11```|
 |Makefile:1318: *** missing separator.  Stop |编辑```src/Makefile``` 在1318行，删除前面的空格替换为tab输入 |
+|如果遇到 ```warning: #warning _FORTIFY_SOURCE requires compiling with optimization (-O) [-Wcpp]```|修改 ./Makefile 和 ./src/Makefile， 找到```CC = gcc``` 修改为改为： ```CC = gcc  -std=gnu++11```|
