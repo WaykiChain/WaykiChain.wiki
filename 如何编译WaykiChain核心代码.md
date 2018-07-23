@@ -1,0 +1,21 @@
+### 运行环境：
+最好使用64位 ubuntu 14.04, 不然可能出现一些问题。
+Linux 运行环境准备，需要的运行环境和比特币的一样，如下运行如下命令去准备运行环境
+```
+$sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3
+
+$sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev
+
+$sudo apt-get install software-properties-common
+    sudo add-apt-repository ppa:bitcoin/bitcoin
+    sudo apt-get update
+sudo apt-get install libdb4.8-dev libdb4.8++-dev
+```
+### 编译：
+1. 源代码是开源的，请从该网站下载源代码：https://github.com/WaykiChain/WaykiChain
+1. 编译步骤：
+* 进入WaykiChain/linux_shell文件夹，运行 ./linux_sh。
+* 进入WaykiChain文件夹，运行 ./autogen-coin-man.sh coin
+* 进入WaykiChain/share文件夹，运行 sudo chmod 777 genbuild.sh
+* 进入WaykiChain文件夹， 运行make 
+* 进入WaykiChain/src 文件夹， coind 就是可执行文件，拷贝到自己部署的文件夹下
