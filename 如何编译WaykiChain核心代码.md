@@ -21,9 +21,6 @@ sudo apt-get install libdb4.8-dev libdb4.8++-dev
 * 进入WaykiChain/src 文件夹: coind 就是可执行文件，拷贝到自己部署的文件夹下
 
 ### 常见问题和解决方案
-* 如果遇到 ```warning: #warning _FORTIFY_SOURCE requires compiling with optimization (-O) [-Wcpp]```
-
-修改 ./Makefile 和 ./src/Makefile， 在第331行改为：
-```
-CC = gcc  -std=gnu++11
-```
+|问题|解决方案|
+|---|---|
+|如果遇到 ```warning: #warning _FORTIFY_SOURCE requires compiling with optimization (-O) [-Wcpp]```|修改 ./Makefile 和 ./src/Makefile， 找到```CC = gcc``` 修改为改为： ```CC = gcc  -std=gnu++11```|
