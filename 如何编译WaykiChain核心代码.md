@@ -20,7 +20,7 @@ sudo apt-get install libdb4.8-dev libdb4.8++-dev
 * 进入WaykiChain文件夹， 运行 ```$make ```
 * 进入WaykiChain/src 文件夹: coind 就是可执行文件，拷贝到自己部署的文件夹下
 
-###常见问题和解决方案
+### 常见问题和解决方案
 * 如果遇到 ```warning: #warning _FORTIFY_SOURCE requires compiling with optimization (-O) [-Wcpp]```
 
 vi Makefile, 把cc加上 改为
