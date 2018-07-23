@@ -14,8 +14,8 @@ sudo apt-get install libdb4.8-dev libdb4.8++-dev
 ### 编译：
 1. 源代码是开源的，请从该网站下载源代码：https://github.com/WaykiChain/WaykiChain
 1. 编译步骤：
-* 进入WaykiChain/linux_shell文件夹，运行 ./linux_sh。
-* 进入WaykiChain文件夹，运行 ./autogen-coin-man.sh coin
-* 进入WaykiChain/share文件夹，运行 sudo chmod 777 genbuild.sh
-* 进入WaykiChain文件夹， 运行make 
-* 进入WaykiChain/src 文件夹， coind 就是可执行文件，拷贝到自己部署的文件夹下
+* 进入WaykiChain/linux_shell文件夹，运行 ```$./linux_sh ```
+* 进入WaykiChain文件夹，运行 ```$./autogen-coin-man.sh coin``` (主链)
+* 进入WaykiChain/share文件夹，运行 ```$sudo chmod +x genbuild.sh```
+* 进入WaykiChain文件夹， 运行 ```$make ```
+* 进入WaykiChain/src 文件夹: coind 就是可执行文件，拷贝到自己部署的文件夹下
