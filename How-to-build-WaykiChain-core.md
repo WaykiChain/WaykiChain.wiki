@@ -14,8 +14,8 @@ $sudo apt-get install libdb4.8-dev libdb4.8++-dev
 ### Build steps
 1. Get the source code：```git clone https://github.com/WaykiChain/WaykiChain```
 1. Detailed steps：
-* Enter ./WaykiChain/linux_shell文件夹，运行 ```$sh ./linux.sh ```
-* Enter ./WaykiChain and run ```$sh ./autogen-coin-man.sh coin``` (主链)
+* Enter ./WaykiChain/linux_shell and run ```$sh ./linux.sh ```
+* Enter ./WaykiChain and run ```$sh ./autogen-coin-man.sh coin``` (for mainnet)
 * Enter ./WaykiChain/share and run ```$sudo chmod +x genbuild.sh```
 * Enter ./WaykiChain and run ```$make ```
-* Enter ./WaykiChain/src and you will find ```coind``` which is the core executable and just copy it to the target directory for deployment
+* Enter ./WaykiChain/src and you will find ```coind``` (the core executable) and just copy it to the target directory for deployment
