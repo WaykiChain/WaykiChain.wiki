@@ -17,7 +17,6 @@ sudo apt-get install libdb4.8-dev libdb4.8++-dev
 * 进入WaykiChain目录：```$cd WaykiChain```
 * 运行 ```$sh ./linux_shell/linux.sh ```
 * 运行 ```$sh ./autogen-coin-man.sh coin```
-* 运行 ```./configure```
 * 运行 ```$sudo chmod +x ./share/genbuild.sh```
 * 运行 ```$make ```
 * 编译后的可执行文件：./src/coind 将其拷贝到自己部署的文件夹下
