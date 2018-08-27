@@ -1,6 +1,9 @@
 ````
 rpcuser=waykichain
 rpcpassword=admin
+uiport=4555
+rpcport=6968
+rpcallowip=0.0.0.0
 blockminsize=1000
 zapwallettxes=0
 debug=INFO
@@ -10,9 +13,6 @@ logprintfofile=1
 logprintfileline=1
 server=1
 listen=1
-uiport=4555
-rpcport=6968
-rpcallowip=0.0.0.0
 isdbtraversal=1
 disablesafemode=1
 gen=1
