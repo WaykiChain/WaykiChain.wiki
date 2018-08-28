@@ -6,5 +6,6 @@
 | [[常见问题汇总]] | [[FAQ]] | 
 |[[如何编译WaykiChain核心代码]] | [[How to build WaykiChain core]] |
 | [[如何运行WaykiChain节点程序]] | [[How to run WaykiChain core program]]|
-|节点交互JSON RPC API文档| [CmdHelp](https://github.com/WaykiChain/WaykiChain/blob/master/docs/CmdHelp.md)|
+
+* 节点交互JSON RPC API文档: [CmdHelp](https://github.com/WaykiChain/WaykiChain/blob/master/docs/CmdHelp.md)
 
