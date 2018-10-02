@@ -1,6 +1,6 @@
 | Question | Answer |
 |---|---|
-| Consensus Algorith | DPOS |
+| Consensus Algorithm | DPOS |
 | Block Speed| 10 sec/block |
 | Orphan Blocks existing? | Yes |
 | Confirmation | 12 |
@@ -13,7 +13,5 @@
 | Failure/Invalid transaction gets logged into blocks？| No (all Tx fees will be refunded) |
 | Misbehavior users (like DDOS attackers) | Will be blacklisted| 
 | Dividend mechanism  | To-be-filled |
-|特点技术 | 分片/侧链/跨链/零知识证明/智能合约 |
-|ERC20 : WICC换币比例 | 1:1 |
-|合约充值| 支持，但是需要理解使用场景 |
+| ERC20 : WICC conversion rate | 1:1 |
 | Support Network Type| mainnet, testnet |
