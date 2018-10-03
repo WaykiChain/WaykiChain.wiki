@@ -1,7 +1,7 @@
 ### Build Environment：
 * For now, it is best to build under Ubuntu 14.04. Otherwise some unexpected problems might happen.
 
-* Following prerequisite libraries/tools must be installed prior to build process
+* Following prerequisite libraries/tools must be installed prior to the build process
 ```
 $sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3
 $sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev
