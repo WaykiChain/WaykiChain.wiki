@@ -15,6 +15,6 @@ server=1
 listen=1
 isdbtraversal=1
 disablesafemode=1
-gen=1
+gen=0
 genproclimit=1000000
 rpcthreads=8
