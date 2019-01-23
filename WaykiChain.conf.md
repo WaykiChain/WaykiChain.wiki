@@ -1,6 +1,6 @@
 ````
-rpcuser=waykichain
-rpcpassword=admin
+rpcuser=wiccadmin
+rpcpassword=wicc1000
 uiport=4555
 rpcport=6968
 rpcallowip=*.*.*.*
