@@ -23,6 +23,5 @@ $ sudo yum install -y autoconf automake boost-devel libdb4-cxx libdb4-cxx-devel 
 $ cd WaykiChain
 $ sh ./linux_shell/linux.sh
 $ sh ./autogen-coin-man.sh coin
-$ sudo chmod +x ./share/genbuild.sh
 $ make
 ```
