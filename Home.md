@@ -8,4 +8,5 @@
 | [[如何运行 WaykiChain 节点程序]] | [[How to run WaykiChain core program]]|
 
 * 节点交互JSON RPC API文档: [CmdHelp](https://github.com/WaykiChain/WaykiChain/blob/master/docs/CmdHelp.md)
+* WaykiChain TPS 性能测试: [[WaykiChain TPS 性能测试]]
 
