@@ -3,7 +3,7 @@
 1. 节点程序版本
 * 仓库：`https://github.com/WaykiChain/WaykiChain`
 * 分支：`master`
-* CommitID：`3663de7a10a277a84831d5c1e076305f46825b1c`
+* Commit ID：`3663de7a10a277a84831d5c1e076305f46825b1c`
 
 2. 节点程序运行环境
 节点程序运行在阿里云 ECS Docker 环境，配置如下：
@@ -190,4 +190,4 @@ root@0c1d475c709b:/WaykiChain# for((i=10;i<21;++i)) do ./coind -datadir=. getblo
 2019-04-14 02:09:18 [miner.cpp:525]MINER: CheckWork used time:8814 ms
 ```
 
-从上述数据可以看到，单个区块最多能够打包将近 55888 个交易，等价于 TPS 峰值 5.5K。另外，当 TPS 接近 5.5 K 时，创建区块花费时间接近 10s，由于 WaykiChain 的出块间隔是 10s，因此创建区块时间必须少于 10s 才能留下时间将新创建的区块广播出去。
+从上述数据可以看到，单个区块最多能够打包将近 55888 个交易，等价于 TPS 峰值 5.5K。另外，当 TPS 接近 5.5 K 时，创建区块花费时间接近 10s，已经接近创建区块所能花费时间的极限。因为 WaykiChain 的出块间隔是 10s，因此创建区块时间必须少于 10s 才能留下时间将新创建的区块广播出去。
