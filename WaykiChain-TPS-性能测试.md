@@ -4,6 +4,7 @@
 * 仓库：`https://github.com/WaykiChain/WaykiChain`
 * 分支：`master`
 * Commit ID：`3663de7a10a277a84831d5c1e076305f46825b1c`
+* 编译选项：Release 版本
 
 2. 节点程序运行环境
 节点程序运行在阿里云 ECS Docker 环境，配置如下：
