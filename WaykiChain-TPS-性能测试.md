@@ -83,7 +83,7 @@ regtest=1
 ./coind -datadir=./ importprivkey Y6J4aK6Wcs4A3Ex4HXdfjJ6ZsHpNZfjaS4B9w7xqEnmFEYMqQd13
 ```
 
-### 3. 通过 startgeneration 指定测试目标 TPS
+### 3. 通过 startcommontpstest 指定测试目标 TPS
 > 通过 `./coind -datadir=. getblockcount` 获取并记录 TPS 压测起始区块高度。
 
 如，20 60 表示 每 20 ms 创建 60 个普通转账交易，即，测试目标 TPS 为 3000
@@ -139,7 +139,7 @@ static const unsigned int DEFAULT_BLOCK_MAX_SIZE = 4750000;
 ```
 
 ### 2. 按照“测试方法” 进行测试
-通过不断调整 startgeneration 参数 period 与 batchSize，观察节点在不同的 TPS 预期值下的表现。
+通过不断调整 startcommontpstest 参数 period 与 batchSize，观察节点在不同的 TPS 预期值下的表现。
 例如，`./coind -datadir=. startcommontpstest 20 100`，即，TPS 预期值 5000
 
 ```code
