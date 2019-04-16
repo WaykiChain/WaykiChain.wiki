@@ -19,7 +19,7 @@
 
 4. 测试原理
 * 节点运行在 regtest 网络，并导入 11 个记账账户私钥
-* 通过 startgeneration rpc 触发 TPS 性能测试
+* 通过 startcommontpstest rpc 触发 TPS 性能测试
 * 由一个专门构造普通转账交易的线程不停地生成交易并放入队列，由另外一个线程从队列取出交易并添加到内存池
 * 矿工线程从内存池取出交易打包，完成出块
 
@@ -88,14 +88,14 @@ regtest=1
 
 如，20 60 表示 每 20 ms 创建 60 个普通转账交易，即，测试目标 TPS 为 3000
 ```code
-./coind -datadir=. startgeneration 20 60
+./coind -datadir=. startcommontpstest 20 60
 ```
 
 ### 4. 停止 TPS 压测
 > 压测时间 `2~5` min，通过 `./coind -datadir=. getblockcount` 获取并记录 TPS 压测终止区块高度。
 > 停止 TPS 压测
 ```code
-./coind -datadir=. startgeneration 0 0
+./coind -datadir=. startcommontpstest 0 0
 ```
 
 ### 5. 统计 TPS 结果
@@ -140,7 +140,7 @@ static const unsigned int DEFAULT_BLOCK_MAX_SIZE = 4750000;
 
 ### 2. 按照“测试方法” 进行测试
 通过不断调整 startgeneration 参数 period 与 batchSize，观察节点在不同的 TPS 预期值下的表现。
-例如，`./coind -datadir=. startgeneration 20 100`，即，TPS 预期值 5000
+例如，`./coind -datadir=. startcommontpstest 20 100`，即，TPS 预期值 5000
 
 ```code
 root@0c1d475c709b:/WaykiChain# for((i=10;i<21;++i)) do ./coind -datadir=. getblock $i|grep txnum;done
