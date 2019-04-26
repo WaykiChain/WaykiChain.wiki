@@ -2,16 +2,9 @@
 - 目前仅支持 Linux 系列 64 位系统，包含 Ubuntu 14.x、Ubuntu 16.x、Ubuntu 18.x、CentOS 7.x
 - Linux 运行环境准备，需要的运行环境和比特币的一样，通过运行如下命令去准备运行环境
 
-1. Ubuntu 14.x/16.x/18.x
+1. Ubuntu 14.x/16.x/18.x/CentOS 7.x
 ```
-$ sudo add-apt-repository ppa:bitcoin/bitcoin -y && apt-get update
-$ sudo apt-get install -y build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3 libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev software-properties-common libdb4.8-dev libdb4.8++-dev git
-```
-
-2. CentOS 7.x
-```
-$ sudo yum install -y epel-release
-$ sudo yum install -y autoconf automake boost-devel libdb4-cxx libdb4-cxx-devel libevent-devel libtool openssl-devel gcc-c++ git
+$ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/linuxshell/prepare_prerequisites.sh|bash
 ```
 
 ### 编译
