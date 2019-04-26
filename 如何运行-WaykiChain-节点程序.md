@@ -4,7 +4,7 @@
 
 ### How to run the program in background?
 
- ```$./coind -datadir=. -daemon &``` 
+ ```$./coind -datadir=. &``` 
 
 ### How to modify the configuration file?
 1. get the file from [[WaykiChain.conf]]
