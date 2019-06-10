@@ -13,8 +13,9 @@ $ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/linux
 > 编译后的可执行文件位置：./src/coind
 
 ```code
-$ cd WaykiChain
-$ sh ./linux_shell/linux.sh
+$ cd WaykiChain/linuxshell
+$ sh ./linux.sh
+$ cd ..
 $ sh ./autogen-coin-man.sh coin
 $ make
 ```
