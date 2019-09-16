@@ -3,7 +3,7 @@
 * Following prerequisite libraries/tools must be installed prior to the build process.
 
 ```
-$ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/linuxshell/prepare_prerequisites.sh|bash
+$ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/distros/linuxshell/prepare_prerequisites.sh |bash
 ```
 
 ### Build steps
@@ -14,7 +14,7 @@ $ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/linux
 ```code
 $ cd WaykiChain/distros/linuxshell
 $ sh ./linux.sh
-$ cd ..
+$ cd ../..
 $ sh ./autogen-coin-man.sh coin
 $ make
 ```
