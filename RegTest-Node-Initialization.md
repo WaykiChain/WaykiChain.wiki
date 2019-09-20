@@ -1,7 +1,7 @@
 ## RegTest Node Initialization Process
 
 ### RegTest Network
-One single WaykiChain RegTest Node can be configured with 11 miners (or block producers) and then will be able to mine blocks, which is the simplest way of running a RegTest network. But of course, there can be more than one minder nodes that run together as long as each of which is loaded with one or multiple miner keys.
+One single WaykiChain RegTest Node can be configured with 11 miners (or block producers) and then will be able to mine blocks, which is the simplest way of running a RegTest network. But of course, there can be more than one miner nodes that run together as long as each of which is loaded with one or multiple miner keys.
 
 ### Single-node Setup Execution Script
 
