@@ -1,5 +1,5 @@
 ### Build Environment
-* For now, support Linux-like 64bit systems, such as Ubuntu 14.x/Ubuntu 16.x/Ubuntu 18.x/Cent OS 7.x only.
+* We support Linux-like 64bit systems, such as Ubuntu 14.x/Ubuntu 16.x/Ubuntu 18.x/Cent OS 7.x only.
 * Following prerequisite libraries/tools must be installed prior to the build process.
 
 ```
