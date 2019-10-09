@@ -14,7 +14,7 @@ $ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/distr
 ```code
 $ cd WaykiChain/distros/linuxshell
 $ sh ./linux.sh
-$ cd ../..
+$ cd ../../
 $ sh ./autogen-coin-man.sh coin
 $ make
 ```
