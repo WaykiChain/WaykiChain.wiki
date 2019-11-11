@@ -1,5 +1,7 @@
 * 欢迎来到维基链知识百科
 * Welcome to the WaykiChain wiki!
+* WaykiChain版本发布下载(Binary Release Download): [[WaykiChain Binary Releases]]
+
 
 |中文版Wiki|English Wiki|
 |---|---|
