@@ -5,10 +5,22 @@ V2.0|[coind-3d9270-ubuntu14.04-f7c059463c85e93150fd571936f2782d.tar.gz](https://
 
 [](ubuntu14)
 ## Ubuntu 16.04 
+Version|Download
+-|-|
 
-[](ubuntu14)
+[](ubuntu16)
 ## Ubuntu 18.04
+Version|Download
+-|-|
 
-## CentOS 6.4
-
+[](ubuntu16)
 ## CentOS 7.4
+Version|Download
+-|-|
+
+[](centos7.4)
+## CentOS 7.6
+Version|Download
+-|-|
+
+[](centos7.6)
