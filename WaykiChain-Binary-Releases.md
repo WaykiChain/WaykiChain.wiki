@@ -1,4 +1,5 @@
 ## Ubuntu 14.04
+版本|下载
 -|-|
 V2.0|coind-3d9270-ubuntu14.04-f7c059463c85e93150fd571936f2782d.tar.gz(https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-ubuntu14.04-f7c059463c85e93150fd571936f2782d.tar.gz)
 
