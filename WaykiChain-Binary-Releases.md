@@ -21,7 +21,7 @@ V2.0|[coind-3d9272-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz](https://wa
 V2.0|[coind-3d9273-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9273-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz)
 V2.0|[coind-3d9274-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9274-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz)
 V2.0|[coind-3d9275-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9275-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz)
-V2.0|[coind-3d9270-centos7.4-141fd0e37027673b6a47c0ac145f7d9a](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz)
+V2.0|[coind-3d9270-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-centos7.4-141fd0e37027673b6a47c0ac145f7d9a.tar.gz)
 
 [](centos7.4)
 ## CentOS 7.6
