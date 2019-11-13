@@ -2,18 +2,18 @@
 Version|Download
 -|-|
 
-[](ubuntu14)
+[](ubuntu14.04)
 ## Ubuntu 16.04 
 Version|Download
 -|-|
 
-[](ubuntu16)
+[](ubuntu16.04)
 ## Ubuntu 18.04
 Version|Download
 -|-|
 v2.0.0|[coind-3d9270-ubuntu14.04-d38cb236e3f294829dd307ca1d51352f.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-ubuntu14.04-d38cb236e3f294829dd307ca1d51352f.tar.gz)
 
-[](ubuntu18)
+[](ubuntu18.08)
 ## CentOS 7.4
 Version|Download
 -|-|
