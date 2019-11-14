@@ -1,7 +1,6 @@
 ## Ubuntu 14.04
 Version|Download
 -|-|
-v2.0.0|[coind-3d9270-ubuntu14.04-d38cb236e3f294829dd307ca1d51352f.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-ubuntu14.04-d38cb236e3f294829dd307ca1d51352f.tar.gz)
 v2.0.1|[coind-6b5dd5-ubuntu14.04-19ae806e197eae31dfb0fac4e8fa6922.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-ubuntu14.04-19ae806e197eae31dfb0fac4e8fa6922.tar.gz)
 
 [](ubuntu14.04)
@@ -16,6 +15,7 @@ v2.0.1|[coind-6b5dd5-ubuntu16.04-57ce5daa3eb18f246c6f43ac49c130db.tar.gz](https:
 Version|Download
 -|-|
 v2.0.0|[coind-3d9270-ubuntu18.04-95949f6638a87c159b19d25b13e7cb44.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-ubuntu18.04-95949f6638a87c159b19d25b13e7cb44.tar.gz)
+v2.0.1|[coind-6b5dd5-ubuntu18.04-9b26206c3910593ea1e62e11be0cecf7.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-ubuntu18.04-9b26206c3910593ea1e62e11be0cecf7.tar.gz)
 
 [](ubuntu18.04)
 ## CentOS 7.4
