@@ -7,6 +7,7 @@ v2.0.0|[coind-3d9270-ubuntu14.04-d38cb236e3f294829dd307ca1d51352f.tar.gz](https:
 ## Ubuntu 16.04 
 Version|Download
 -|-|
+v2.0.0|[coind-3d9270-ubuntu16.04-e554b9efc197e80fad728d1eb72ce33d.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-ubuntu16.04-e554b9efc197e80fad728d1eb72ce33d.tar.gz)
 
 [](ubuntu16.04)
 ## Ubuntu 18.04
