@@ -9,6 +9,7 @@ v2.0.1|[coind-6b5dd5-ubuntu14.04-19ae806e197eae31dfb0fac4e8fa6922.tar.gz](https:
 Version|Download
 -|-|
 v2.0.0|[coind-3d9270-ubuntu16.04-e554b9efc197e80fad728d1eb72ce33d.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-ubuntu16.04-e554b9efc197e80fad728d1eb72ce33d.tar.gz)
+v2.0.1|[coind-6b5dd5-ubuntu16.04-57ce5daa3eb18f246c6f43ac49c130db.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-ubuntu16.04-57ce5daa3eb18f246c6f43ac49c130db.tar.gz)
 
 [](ubuntu16.04)
 ## Ubuntu 18.04
