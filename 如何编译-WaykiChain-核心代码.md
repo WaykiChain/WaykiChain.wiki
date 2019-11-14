@@ -3,7 +3,7 @@
 - Linux 运行环境准备，需要的运行环境和比特币的一样，通过运行如下命令去准备运行环境
 
 ```
-$ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/linuxshell/prepare_prerequisites.sh|bash
+$ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/distros/linuxshell/prepare_prerequisites.sh|bash
 ```
 
 ### 编译
