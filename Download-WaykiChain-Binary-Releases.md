@@ -13,6 +13,7 @@ v2.0.0|[coind-3d9270-ubuntu16.04-e554b9efc197e80fad728d1eb72ce33d.tar.gz](https:
 ## Ubuntu 18.04
 Version|Download
 -|-|
+v2.0.0|[coind-3d9270-ubuntu18.04-95949f6638a87c159b19d25b13e7cb44.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-ubuntu18.04-95949f6638a87c159b19d25b13e7cb44.tar.gz)
 
 [](ubuntu18.04)
 ## CentOS 7.4
