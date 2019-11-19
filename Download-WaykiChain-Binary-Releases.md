@@ -28,5 +28,6 @@ v2.0.0|[coind-6b5dd5-centos7.4-ce88f479ecd4b9607349db93ff1dd14d.tar.gz](https://
 Version|Download
 -|-|
 v2.0.0|[coind-3d9270-centos7.6-42fd213af02b05eaa663df86a61823d6.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-centos7.6-42fd213af02b05eaa663df86a61823d6.tar.gz)
+v2.0.0|[coind-6b5dd5-centos7.6-9ffced0a11b15532cdf60476033baa05.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-centos7.6-9ffced0a11b15532cdf60476033baa05.tar.gz)
 
 [](centos7.6)
