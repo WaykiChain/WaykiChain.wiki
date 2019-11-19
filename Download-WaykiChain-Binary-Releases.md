@@ -2,6 +2,7 @@
 Version|Download
 -|-|
 v2.1.3|[coind-6b5dd5-ubuntu14.04-19ae806e197eae31dfb0fac4e8fa6922.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-ubuntu14.04-19ae806e197eae31dfb0fac4e8fa6922.tar.gz)
+
 [](ubuntu14.04)
 ## Ubuntu 16.04 
 Version|Download
