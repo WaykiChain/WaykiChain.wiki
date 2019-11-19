@@ -15,6 +15,7 @@ Version|Download
 -|-|
 v2.0.0|[coind-3d9270-ubuntu18.04-95949f6638a87c159b19d25b13e7cb44.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-3d9270-ubuntu18.04-95949f6638a87c159b19d25b13e7cb44.tar.gz)
 v2.0.1|[coind-6b5dd5-ubuntu18.04-9b26206c3910593ea1e62e11be0cecf7.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-ubuntu18.04-9b26206c3910593ea1e62e11be0cecf7.tar.gz)
+v2.0.1|[coind-6b5dd5-ubuntu18.04-4e60685b6e145dc9a13a70b686109abd.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-ubuntu18.04-4e60685b6e145dc9a13a70b686109abd.tar.gz)
 
 [](ubuntu18.04)
 ## CentOS 7.4
