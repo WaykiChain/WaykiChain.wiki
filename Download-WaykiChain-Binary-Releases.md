@@ -14,6 +14,7 @@ v2.1.3|[coind-6b5dd5-ubuntu16.04-57ce5daa3eb18f246c6f43ac49c130db.tar.gz](https:
 Version|Download
 -|-|
 v2.1.3|[coind-6b5dd5-ubuntu18.04-4e60685b6e145dc9a13a70b686109abd.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-ubuntu18.04-4e60685b6e145dc9a13a70b686109abd.tar.gz)
+v2.1.3|[coind-35f332-ubuntu18.04-964957b36421e087773a7556c10a46c8.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-35f332-ubuntu18.04-964957b36421e087773a7556c10a46c8.tar.gz)
 
 [](ubuntu18.04)
 ## CentOS 7.4
