@@ -3,7 +3,7 @@
 * Following prerequisite libraries/tools must be installed prior to the build process.
 
 ```
-$ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/distros/linuxshell/prepare_prerequisites.sh |bash
+$ sudo curl -k https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/distros/linuxshell/prepare_prerequisites.sh |bash
 ```
 
 ### Build steps
