@@ -21,8 +21,8 @@ v2.1.3|[coind-35f332-ubuntu18.04-964957b36421e087773a7556c10a46c8.tar.gz](https:
 ## CentOS 7.4
 Version|Download
 -|-|
-v2.1.3|[coind-6b5dd5-centos7.4-ce88f479ecd4b9607349db93ff1dd14d.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-centos7.4-ce88f479ecd4b9607349db93ff1dd14d.tar.gz)
 v2.1.3|[coind-35f332-centos7.4-283a1ed19c3780ac93cdfe11d153fabc.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-35f332-centos7.4-283a1ed19c3780ac93cdfe11d153fabc.tar.gz)
+v2.1.3|[coind-f2d926-centos7.4-.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-f2d926-centos7.4-.tar.gz)
 
 [](centos7.4)
 ## CentOS 7.6
