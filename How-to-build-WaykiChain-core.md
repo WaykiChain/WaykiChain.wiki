@@ -5,6 +5,11 @@
 ```
 $ sudo curl -k https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/distros/linuxshell/prepare_prerequisites.sh |bash
 ```
+### Install GDB for debugging
+```
+apt-get update
+apt-get install gdb
+```
 
 ### Build steps
 1. Get the source code from [WaykiChain](https://github.com/WaykiChain/WaykiChain)
