@@ -8,6 +8,13 @@ $ sudo curl -k https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/di
 
 ### Build steps
 1. Get the source code from [WaykiChain](https://github.com/WaykiChain/WaykiChain)
+
+```
+$ git clone --recurse-submodules https://github.com/WaykiChain/WaykiChain
+$ git submodule update --init --recursive
+$ git pull --recurse-submodules
+```
+
 2. Detailed steps
 > you will find the core executable under the directory `src/coind`.
 
