@@ -12,8 +12,8 @@
     -p 6969:6969 -p 19201:19201 \
     -v `pwd`/datadir:/data/datadir \
     -d \
-    --name wasmTest1 \
-    tiger/wasm_test:v2
+    --name wicc/waykicoind \
+    wicc/waykicoind
 
 ### 3.Guided Installation (Building from source code)
 
@@ -38,6 +38,7 @@
 
 ### 6.Generated a new address
 
+     docker exec -it wicc/waykicoind bash
     ./coind -datadir=. getnewaddr
 
 ### 7. Get the miner fee from the transfer transaction.
