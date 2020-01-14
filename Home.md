@@ -8,6 +8,8 @@
 | [[常见问题汇总]] | [[FAQ]] | 
 |[[如何编译 WaykiChain 核心代码]] | [[How to build WaykiChain core]] |
 | [[如何运行 WaykiChain 节点程序]] | [[How to run WaykiChain core program]]|
+| [[WASM智能合约开发指南]] | [[WASM Smart Contract DevGuild]]|
+
 
 * 节点交互JSON RPC API文档: [CmdHelp](https://github.com/WaykiChain/WaykiChain/blob/master/docs/CmdHelp.md)
 * WaykiChain TPS 性能测试: [[WaykiChain TPS 性能测试]]
