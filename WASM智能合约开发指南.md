@@ -12,8 +12,8 @@
     -p 6969:6969 -p 19201:19201 \
     -v `pwd`/datadir:/data/datadir \
     -d \
-    --name wasmTest1 \
-    tiger/wasm_test:v2
+    --name wicc/waykicoind \
+    wicc/waykicoind
 
 ### 3.Guided Installation (Building from source code)
 
@@ -38,6 +38,7 @@
 
 ### 6.生成一个新地址
 
+     docker exec -it wicc/waykicoind bash
     ./coind -datadir=. getnewaddr
 
 ### 7. 转账获得提交交易所必须的矿工费
@@ -67,7 +68,7 @@
 ```
 
 | Args      | description | example                  |
-|:---------:|:-----------:| ------------------------:|
+|:---------:|:-----------:|:------------------------:|
 | sender    | 发送者         | alicexxxxxxx             |
 | contract  | 合约          | alicexxxxxxx             |
 | wasm_code | 合约代码        | /data/datadir/hello.wasm |
