@@ -6,7 +6,7 @@
 
     Ubuntu 14.x/Ubuntu 16.x/Ubuntu 18.x/
 
-### 2. Install Docker(Skip this step if you have installed docker)
+### 2. Install Docker (Skip this step if you have installed docker)
 
     https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
