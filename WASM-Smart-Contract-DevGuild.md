@@ -44,7 +44,7 @@ docker run --name waykicoind-wasm \
 ### 6. Update the coind
 
 ```
- docker cp “coind路径” waykicoind-wasm:/opt/wicc/
+ docker cp “coind path” waykicoind-wasm:/opt/wicc/
 
  docker restsrt waykicoind-wasm
 ```
