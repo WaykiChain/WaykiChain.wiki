@@ -16,7 +16,7 @@
    
 ### 4. 运行容器
 ```
-> docker run --name waykicoind-wasm \      
+ docker run --name waykicoind-wasm \      
   -p 6968:6968 -p 6968:18920 \       
   -v `pwd`/conf/WaykiChain.conf:/root/.WaykiChain/WaykiChain.conf \        
   -v `pwd`/data:/root/.WaykiChain/regtest \        
@@ -28,15 +28,15 @@
 ### 5. 持续查看容器内的日志输出方式
 
 ```
-> docker logs -f waykicoind-wasm
+ docker logs -f waykicoind-wasm
 ```
 
 ### 6. 
 
 ```
-> docker cp “coind路径” waykicoind-wasm:/opt/wicc/
+ docker cp “coind路径” waykicoind-wasm:/opt/wicc/
 
-> docker restsrt waykicoind-wasm
+ docker restsrt waykicoind-wasm
 ```
 
 ### 7. 编译源代码
@@ -65,7 +65,7 @@
 
 ### 11. 生成一个新地址
 
-     docker exec -it wicc/waykicoind bash
+     docker exec -it waykicoind-wasm bash
     ./coind -datadir=. getnewaddr
 
 ### 12. 转账获得提交交易所必须的矿工费
