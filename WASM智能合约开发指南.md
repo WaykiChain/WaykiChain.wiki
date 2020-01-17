@@ -31,7 +31,7 @@
  docker logs -f waykicoind-wasm
 ```
 
-### 6. 
+### 6. 更新coind时的操作
 
 ```
  docker cp “coind路径” waykicoind-wasm:/opt/wicc/
