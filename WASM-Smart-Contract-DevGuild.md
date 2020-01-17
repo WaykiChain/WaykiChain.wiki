@@ -27,10 +27,10 @@ docker run --name waykicoind-wasm \
 ````````````
 | Args      | description                                     |
 |:---------:|:-----------------------------------------------:|
-| config file    | `pwd`/conf/WaykiChain.conf                 |
-| data directory  | `pwd`/data                                |
-| wasm contract file | `pwd`/wasm                             |
-| lua contract file  | `pwd`/lua |
+| `pwd`/conf/WaykiChain.conf     |   config file              |
+| `pwd`/data |   data directory                              |
+| `pwd`/wasm  |   wasm contract file                          |
+| `pwd`/lua   |  lua contract file|
 | sh -c -contracts_console | to cover the containner default start CMD - "./coind"，can output the debug info of wasm|
 
 ````````````
