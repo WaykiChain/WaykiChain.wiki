@@ -24,6 +24,7 @@ docker run --name waykicoind-wasm \
   -v `pwd`/lua:/tmp/lua \        
   -d  wicc/waykicoind:test sh -c "./coind -contracts_console"
 
+````````````
 | Args      | description                                     |
 |:---------:|:-----------------------------------------------:|
 | config file    | `pwd`/conf/WaykiChain.conf                 |
