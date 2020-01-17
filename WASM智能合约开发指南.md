@@ -16,7 +16,13 @@
    
 ### 4. 运行容器
 ```
-> docker run --name waykicoind-wasm \        -p 6968:6968 -p 6968:18920 \        -v `pwd`/conf/WaykiChain.conf:/root/.WaykiChain/WaykiChain.conf \        -v `pwd`/data:/root/.WaykiChain/regtest \        -v `pwd`/wasm:/tmp/wasm \        -v `pwd`/lua:/tmp/lua \        -d  wicc/waykicoind:test sh -c "./coind -contracts_console"
+> docker run --name waykicoind-wasm \      
+  -p 6968:6968 -p 6968:18920 \       
+  -v `pwd`/conf/WaykiChain.conf:/root/.WaykiChain/WaykiChain.conf \        
+  -v `pwd`/data:/root/.WaykiChain/regtest \        
+  -v `pwd`/wasm:/tmp/wasm \        
+  -v `pwd`/lua:/tmp/lua \        
+  -d  wicc/waykicoind:test sh -c "./coind -contracts_console"
 ```
 
 ### 5. 持续查看容器内的日志输出方式
