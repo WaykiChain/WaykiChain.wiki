@@ -15,7 +15,7 @@
     docker pull wicc/waykicoind:test      
 
 ### 4. Run the container
-
+`````````
 docker run --name waykicoind-wasm \      
   -p 6968:6968 -p 6968:18920 \       
   -v `pwd`/conf/WaykiChain.conf:/root/.WaykiChain/WaykiChain.conf \        
@@ -30,7 +30,7 @@ docker run --name waykicoind-wasm \
 4. lua contract file ：`pwd`/lua
 5. sh -c "./coind -contracts_console" : to cover the containner default start CMD - "./coind"
 6. Start with args “-contracts_console”, can output the debug info of wasm.
-
+````````````
 ### 5. Continue see the log of the container's output 
 
 ```
