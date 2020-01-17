@@ -12,30 +12,46 @@
 
 ### 3. Docker pull the image
 
-    docker pull wicc/waykicoind      
+    docker pull wicc/waykicoind:test      
 
 ### 4. Run the container
 
-    docker run \
-    -p 6969:6969 -p 19201:19201 \
-    -v `pwd`/datadir:/data/datadir \
-    -d \
-    --name wicc/waykicoind \
-    wicc/waykicoind
+docker run --name waykicoind-wasm \      
+  -p 6968:6968 -p 6968:18920 \       
+  -v `pwd`/conf/WaykiChain.conf:/root/.WaykiChain/WaykiChain.conf \        
+  -v `pwd`/data:/root/.WaykiChain/regtest \        
+  -v `pwd`/wasm:/tmp/wasm \        
+  -v `pwd`/lua:/tmp/lua \        
+  -d  wicc/waykicoind:test sh -c "./coind -contracts_console"
 
-### 5. Building from source code
+### 5. Continue see the log of the container's output 
+
+```
+ docker logs -f waykicoind-wasm
+```
+
+### 6. Update the coind
+
+```
+ docker cp “coind路径” waykicoind-wasm:/opt/wicc/
+
+ docker restsrt waykicoind-wasm
+```
+
+
+### 7. Building from source code
 
     git clone --recurse-submodules https://github.com/xiaoyu1998/wasm.cdt.git
     cd wasm.cdt
     ./build.sh
     sudo ./install.sh
 
-### 6. Write the contract code
+### 8. Write the contract code
 
     cd examples/hello/src
     vim hello.cpp
 
-### 7. Build wasm from c++ project
+### 9. Build wasm from c++ project
 
     cd examples/hello
     mkdir build
@@ -43,36 +59,36 @@
     cmake ..
     make
 
-### 8. Copy the  code of wasm to the mounted dir of docker
+### 10. Copy the  code of wasm to the mounted dir of docker
 
     cp hello.* /root/datadir/
 
-### 9. Generated a new address
+### 11. Generated a new address
 
     docker exec -it wicc/waykicoind bash
     ./coind -datadir=. getnewaddr
 
-### 10. Get the miner fee from the transfer transaction
+### 12. Get the miner fee from the transfer transaction
 
     ./coind -datadir=. submitsendtx 0-1 wN8JrLk4u8EmYBGs9PqoBnahkjSJXnTY7b "WICC:1000:wi" "WICC:100000:sawi" "Hello, WaykiChain!”
 
-### 11. Register NickID(support inactive)
+### 13. Register NickID(support inactive)
 
 ```
 ./coind -datadir=. submitnickidregistertx "wN8JrLk4u8EmYBGs9PqoBnahkjSJXnTY7b" alicexxxxxxx 1000000
 ```
 
-### 12. Call the contract code
+### 14. Call the contract code
 
 ```
 ./coind -datadir=. submitwasmcontractcalltx "alicexxxxxxx" "alicexxxxxxx" "hi" '["tiger"]'
 ```
 
-### 13. Get the account infomation
+### 15. Get the account infomation
 
     ./coind -datadir=. getaccountinfo alicexxxxxxx
 
-### 14. Deploy the contract
+### 16. Deploy the contract
 
 ```
 ./coind -datadir=. submitwasmcontractdeploytx "alicexxxxxxx" "alicexxxxxxx"  "/data/datadir/hello.wasm" "/data/datadir/hello.abi" 110000000
