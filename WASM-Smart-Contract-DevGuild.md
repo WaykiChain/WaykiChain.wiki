@@ -65,7 +65,7 @@ docker run --name waykicoind-wasm \
 
 ### 11. Generated a new address
 
-    docker exec -it wicc/waykicoind bash
+    docker exec -it waykicoind-wasm bash
     ./coind -datadir=. getnewaddr
 
 ### 12. Get the miner fee from the transfer transaction
