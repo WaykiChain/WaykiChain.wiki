@@ -33,7 +33,8 @@ docker run --name waykicoind-wasm \
 | `pwd`/lua   |  lua contract file|
 | sh -c -contracts_console | to cover the containner default start CMD - "./coind"，can output the debug info of wasm|
 
-````````````
+```````````
+```````````
 
 ### 5. Continue see the log of the container's output 
 
