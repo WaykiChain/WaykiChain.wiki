@@ -11,6 +11,6 @@
 | [[WASM智能合约开发指南]] | [[WASM Smart Contract DevGuild]]|
 
 
-* 节点交互JSON RPC API文档: [CmdHelp](https://github.com/WaykiChain/WaykiChain/blob/master/docs/CmdHelp.md)
+* 节点交互JSON RPC API文档: [DevDocs](https://wicc-devbook.readthedocs.io/en/latest/)
 * WaykiChain TPS 性能测试: [[WaykiChain TPS 性能测试]]
 * 如何初始化私有链RegTest: [[RegTest Node Initialization]] 
