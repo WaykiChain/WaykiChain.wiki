@@ -90,17 +90,7 @@ docker run --name waykicoind-wasm \
 ./coind -datadir=. submitnickidregistertx "wN8JrLk4u8EmYBGs9PqoBnahkjSJXnTY7b" alicexxxxxxx 1000000
 ```
 
-### 14. Call the contract code
-
-```
-./coind -datadir=. submitwasmcontractcalltx "alicexxxxxxx" "alicexxxxxxx" "hi" '["tiger"]'
-```
-
-### 15. Get the account infomation
-
-    ./coind -datadir=. getaccountinfo alicexxxxxxx
-
-### 16. Deploy the contract
+### 14. Deploy the contract
 
 ```
 ./coind -datadir=. submitwasmcontractdeploytx "alicexxxxxxx" "alicexxxxxxx"  "/data/datadir/hello.wasm" "/data/datadir/hello.abi" 110000000
@@ -112,3 +102,15 @@ docker run --name waykicoind-wasm \
 | contract  | contract name                                   | alicexxxxxxx             |
 | wasm_code | the code of the wasm                            | /data/datadir/hello.wasm |
 | wasm_abi  | the description of data structure such as class | /data/datadir/hello.abi  |
+
+### 15. Call the contract code
+
+```
+./coind -datadir=. submitwasmcontractcalltx "alicexxxxxxx" "alicexxxxxxx" "hi" '["tiger"]'
+```
+
+### 16. Get the account infomation
+
+    ./coind -datadir=. getaccountinfo alicexxxxxxx
+
+
