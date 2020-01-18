@@ -17,7 +17,7 @@
 ### 4. Run the container
 `````````
 docker run --name waykicoind-wasm \      
-  -p 6968:6968 -p 6968:18920 \       
+  -p 6968:6968 -p 18920:18920 \       
   -v `pwd`/conf/WaykiChain.conf:/root/.WaykiChain/WaykiChain.conf \        
   -v `pwd`/data:/root/.WaykiChain/regtest \        
   -v `pwd`/wasm:/tmp/wasm \        
@@ -47,7 +47,7 @@ docker run --name waykicoind-wasm \
 ```
  docker cp “coind path” waykicoind-wasm:/opt/wicc/
 
- docker restsrt waykicoind-wasm
+ docker restart waykicoind-wasm
 ```
 
 
