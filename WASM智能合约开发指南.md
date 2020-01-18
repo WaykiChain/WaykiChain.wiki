@@ -17,7 +17,7 @@
 ### 4. 运行容器
 ```
  docker run --name waykicoind-wasm \      
-  -p 6968:6968 -p 6968:18920 \       
+  -p 6968:6968 -p 18920:18920 \       
   -v `pwd`/conf/WaykiChain.conf:/root/.WaykiChain/WaykiChain.conf \        
   -v `pwd`/data:/root/.WaykiChain/regtest \        
   -v `pwd`/wasm:/tmp/wasm \        
@@ -44,7 +44,7 @@
 ```
  docker cp “coind路径” waykicoind-wasm:/opt/wicc/
 
- docker restsrt waykicoind-wasm
+ docker restart waykicoind-wasm
 ```
 
 ### 7. 编译源代码
