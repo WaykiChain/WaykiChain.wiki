@@ -85,18 +85,7 @@
 ```
 ./coind -datadir=. submitnickidregistertx "wN8JrLk4u8EmYBGs9PqoBnahkjSJXnTY7b" alicexxxxxxx 1000000
 ```
-
-### 14. 调用合约
-
-```
-./coind -datadir=. submitwasmcontractcalltx "alicexxxxxxx" "alicexxxxxxx" "hi" '["tiger"]'
-```
-
-### 15. 获取账户信息
-
-    ./coind -datadir=. getaccountinfo alicexxxxxxx
-
-### 16. 部署合约
+### 14. 部署合约
 
 ```
 ./coind -datadir=. submitwasmcontractdeploytx "alicexxxxxxx" "alicexxxxxxx"  "/data/datadir/hello.wasm" "/data/datadir/hello.abi" 110000000
@@ -108,3 +97,15 @@
 | contract  | 合约          | alicexxxxxxx             |
 | wasm_code | 合约代码        | /data/datadir/hello.wasm |
 | wasm_abi  | abi文件       | /data/datadir/hello.abi  |
+
+### 15. 调用合约
+
+```
+./coind -datadir=. submitwasmcontractcalltx "alicexxxxxxx" "alicexxxxxxx" "hi" '["tiger"]'
+```
+
+### 16. 获取账户信息
+
+    ./coind -datadir=. getaccountinfo alicexxxxxxx
+
+
