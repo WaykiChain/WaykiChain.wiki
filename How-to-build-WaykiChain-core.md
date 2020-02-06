@@ -15,7 +15,7 @@ apt-get install gdb
 1. Get the source code from [WaykiChain](https://github.com/WaykiChain/WaykiChain)
 
 ```
-$ git clone --recurse-submodules https://github.com/WaykiChain/WaykiChain
+$ git clone --recurse-submodules https://github.com/WaykiChain/WaykiChain && cd WaykiChain
 $ git submodule update --init --recursive
 $ git pull --recurse-submodules
 ```
