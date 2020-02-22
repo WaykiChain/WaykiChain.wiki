@@ -9,6 +9,8 @@
 |[[如何编译 WaykiChain 核心代码]] | [[How to build WaykiChain core]] |
 | [[如何运行 WaykiChain 节点程序]] | [[How to run WaykiChain core program]]|
 | [[WASM智能合约开发指南]] | [[WASM Smart Contract DevGuild]]|
+| [[编码规范]] | [[Coding Conventions]] | 
+
 
 
 * 节点交互JSON RPC API文档: [DevDocs](https://wicc-devbook.readthedocs.io/en/latest/)
