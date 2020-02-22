@@ -1,6 +1,3 @@
-Coding
-====================
-
 ## General Naming Convention
 
 |Type|Naming Convention| Examples |
