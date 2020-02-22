@@ -31,6 +31,10 @@
 - Persistence
 - Smart Contract Engine
 
+## Passing by value vs passing by reference
+- By value for simple and native types, E.g. int
+- By reference for complex types, E.g. uint256, self defined classes
+
 ## Coding Style
 
 - Please be consistent with the existing coding style.
