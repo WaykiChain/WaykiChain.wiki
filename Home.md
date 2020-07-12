@@ -1,6 +1,6 @@
 # Welcome to WaykiChain wiki!
 ## WaykiChain's four milestones:
-|ver|milestone|effective date|memo|
+|Ver|Milestone|Effective date|Memo|
 |---|---|---|---|
 |1.0|```龙```: Dragon|2018.5.13|mainnet launch: DPOS + Account/Balance Model + LuaVM + 10-sec block interval + (avg. 1000- TPS)|
 |2.0|```腾```: Ascend|2019.10.20|v1.0 + CDP + DEX + (avg. 3300+ TPS) + 3-sec block interval|
