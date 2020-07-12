@@ -2,9 +2,9 @@
 ## WaykiChain's four big milestones:
 |ver|milestone code|effective date|memo|
 |---|---|---|---|
-|1.0|```龙```: Dragon|2018.5.13|mainnet launch: DPOS + LuaVM + 10-sec block interval + (avg. 1000- TPS)|
+|1.0|```龙```: Dragon|2018.5.13|mainnet launch: DPOS + Account/Balance Model + LuaVM + 10-sec block interval + (avg. 1000- TPS)|
 |2.0|```腾```: Ascend|2019.10.20|v1.0 + CDP + DEX + (avg. 3300+ TPS) + 3-sec block interval|
-|3.0|```虎```: Tiger|2020.7.20|v2.0 + WASM + (DPoS+pBFT) + (CDP+) + (DEX+) + (avg. 4500+ TPS)|
+|3.0|```虎```: Tiger|2020.7.20|v2.0 + WASM + (DPoS+pBFT) + (CDP+) + (DEX+) + (avg. 4500+ TPS) + UTXO + DeGov|
 |4.0|```越```: Big Leap| TBD |Under planning: Side-chain & Sharding, 50K+ TPS|
 
 ## FAQ 
