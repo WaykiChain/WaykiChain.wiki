@@ -7,7 +7,7 @@
 * [[How to set up a RegTest Node | RegTest Node Initialization]] 
 
 ## References
-* [DevBook English](https://wicc-devbook.readthedocs.io/en/latest/) - [DevBook 中文](https://wicc-devbook.readthedocs.io/en/latest/)
+* [DevBook English](https://wicc-devbook.readthedocs.io/en/latest/) - [DevBook 中文](https://wicc-devbook.readthedocs.io/zh_CN/latest/)
 * [[WASM Smart Contract DevGuild]]
 * [[WaykiChain Core Coding Convention (C++) | Coding Conventions]]
 * [[WaykiChain Binary Releases Download | Download WaykiChain Binary Releases]]
