@@ -8,6 +8,7 @@
 
 ## References
 * [DevBook English](https://wicc-devbook.readthedocs.io/en/latest/) - [DevBook 中文](https://wicc-devbook.readthedocs.io/zh_CN/latest/)
-* [[WASM Smart Contract DevGuild]]
+* [[WaykiChain Basic Profile | Basic Profile]]
 * [[WaykiChain Core Coding Convention (C++) | Coding Conventions]]
 * [[WaykiChain Binary Releases Download | Download WaykiChain Binary Releases]]
+* [[WASM Smart Contract DevGuild]]
