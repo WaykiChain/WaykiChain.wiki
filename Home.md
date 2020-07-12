@@ -3,7 +3,7 @@
 |Ver|Milestone|Effective date|Memo|
 |---|---|---|---|
 |1.0|```龙```: Dragon|2018.5.13|- Mainnet launch<BR/>- Features: DPOS + Account/Balance Model + LuaVM + 10-sec block interval <BR/>- TPS: avg. 1000-|
-|2.0|```腾```: Ascend|2019.10.20|- Features: v1.0 + CDP + DEX + 3-sec block interval <BR/> TPS: avg. 3300+ |
+|2.0|```腾```: Ascend|2019.10.20|- Features: v1.0 + CDP + DEX + 3-sec block interval <BR/>- TPS: avg. 3300+ |
 |3.0|```虎```: Tiger|2020.7.20|- Features: v2.0 + WASM + pBFT + (CDP+) + (DEX+) + UTXO + DeGov <BR/>- TPS: avg. 4500+ <BR/>- [[v3.0 change list]]|
 |4.0|```越```: Big Leap| TBD |- Features under planning: Side-chain & Sharding <BR/>- TPS: avg. 50K+|
 
