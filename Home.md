@@ -9,9 +9,7 @@
 * [[How to conduct TPS testing|WaykiChain TPS 性能测试]]
 
 # References
-* [DevBook English](https://wicc-devbook.readthedocs.io/en/latest/)
-* [DevBook 中文](https://wicc-devbook.readthedocs.io/en/latest/)
+* [DevBook English](https://wicc-devbook.readthedocs.io/en/latest/) - [DevBook 中文](https://wicc-devbook.readthedocs.io/en/latest/)
 * [[Download WaykiChain Binary Releases]]
-
 * [[RegTest Node Initial Setup | RegTest Node Initialization]] 
-* [[WaykiChain Core Coding Convention | Coding Conventions]]
+* [[WaykiChain Core Coding Convention (C++) | Coding Conventions]]
