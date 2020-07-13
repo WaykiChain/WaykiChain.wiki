@@ -13,8 +13,7 @@ logprintfileline=1
 logtimestamps=1
 listen=1
 disablesafemode=1
-genblock=1
+genblock=0
 genblocklimit=1000000
 debug=INFO
-debug=ERROR
 ```
