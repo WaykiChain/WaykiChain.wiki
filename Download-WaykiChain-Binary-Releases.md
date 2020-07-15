@@ -1,6 +1,7 @@
 ## Ubuntu 14.04
 Version|Download
 -|-|
+v2.1.3|[coind-6b5dd5-ubuntu14.04-57ce5daa3eb18f246c6f43ac49c130db.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-6b5dd5-ubuntu16.04-57ce5daa3eb18f246c6f43ac49c130db.tar.gz)
 
 [](ubuntu14.04)
 ## Ubuntu 16.04 
