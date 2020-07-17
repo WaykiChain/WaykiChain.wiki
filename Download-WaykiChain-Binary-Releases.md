@@ -1,7 +1,3 @@
-## Ubuntu 14.04
-Version|Download
--|-|
-[](ubuntu14.04)
 ## Ubuntu 16.04 
 Version|Download
 -|-|
