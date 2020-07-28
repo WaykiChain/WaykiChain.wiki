@@ -6,7 +6,7 @@ https://github.com/appcypher/awesome-wasm-langs/blob/master/README.md
 
 ### 1. Software Required
 
-    Ubuntu 14.x/Ubuntu 16.x/Ubuntu 18.x/
+    Ubuntu 16.x/Ubuntu 18.x/ CentOS 7
 
 ### 2. Install Docker (Skip this step if you have installed docker)
 
@@ -55,7 +55,7 @@ docker run --name waykicoind-wasm \
 
 ### 7. Building from source code
 
-    git clone --recurse-submodules https://github.com/xiaoyu1998/wasm.cdt.git
+    git clone --recurse-submodules https://github.com/WaykiChain/wicc-wasm-cdt.git
     cd wasm.cdt
     ./build.sh
     sudo ./install.sh
