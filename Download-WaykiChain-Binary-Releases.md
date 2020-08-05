@@ -1,8 +1,8 @@
 ## Ubuntu 16.04 
 Version|Download
 -|-|
-v3.0.0|[coind-cd3713-ubuntu16.04-f157508367872a5101111e8387794c40.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-cd3713-ubuntu16.04-f157508367872a5101111e8387794c40.tar.gz)
 v3.0.0|[coind-f2b5f3-ubuntu16.04-f157508367872a5101111e8387794c40.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-f2b5f3-ubuntu16.04-f157508367872a5101111e8387794c40.tar.gz)
+v3.0.0|[coind-86b380-ubuntu16.04-f157508367872a5101111e8387794c40.tar.gz](https://waykichain.oss-cn-shenzhen.aliyuncs.com/native/release/coind-86b380-ubuntu16.04-f157508367872a5101111e8387794c40.tar.gz)
 
 [](ubuntu16.04)
 ## Ubuntu 18.04
