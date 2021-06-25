@@ -13,7 +13,7 @@ apt-get update
 apt-get install gdb
 ```
 
-### 3. 同步代码子模块
+### 3. 同步代码及包含子模块
 
 1. Get the source code from [WaykiChain](https://github.com/WaykiChain/WaykiChain)
 
