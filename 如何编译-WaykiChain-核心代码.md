@@ -15,7 +15,7 @@ apt-get install gdb
 
 ### 3. 同步代码及包含子模块
 
-1. Get the source code from [WaykiChain](https://github.com/WaykiChain/WaykiChain)
+1. 获取源代码 [WaykiChain](https://github.com/WaykiChain/WaykiChain)
 
 ```
 $ git clone --recurse-submodules https://github.com/WaykiChain/WaykiChain && cd WaykiChain
@@ -24,8 +24,7 @@ $ git pull --recurse-submodules
 ```
 
 ### 4. 完成编译
-1. 获取源代码 [WaykiChain](https://github.com/WaykiChain/WaykiChain)
-2. 具体编译步骤如下：
+1. 具体编译步骤如下：
 
 ```code
 $ cd WaykiChain/distros/linuxshell
