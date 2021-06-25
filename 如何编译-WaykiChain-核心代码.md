@@ -6,6 +6,22 @@
 $ sudo curl https://raw.githubusercontent.com/WaykiChain/WaykiChain/master/distros/linuxshell/prepare_prerequisites.sh|bash
 ```
 
+```
+### Install GDB for debugging
+```
+apt-get update
+apt-get install gdb
+```
+
+### 同步代码子模块
+1. Get the source code from [WaykiChain](https://github.com/WaykiChain/WaykiChain)
+
+```
+$ git clone --recurse-submodules https://github.com/WaykiChain/WaykiChain && cd WaykiChain
+$ git submodule update --init --recursive
+$ git pull --recurse-submodules
+```
+
 ### 编译
 1. 获取源代码 [WaykiChain](https://github.com/WaykiChain/WaykiChain)
 2. 编译步骤
