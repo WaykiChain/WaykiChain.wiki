@@ -25,7 +25,7 @@ $ git pull --recurse-submodules
 
 ### 4. 完成编译
 1. 获取源代码 [WaykiChain](https://github.com/WaykiChain/WaykiChain)
-2. 编译步骤
+2. 具体编译步骤如下：
 
 ```code
 $ cd WaykiChain/distros/linuxshell
