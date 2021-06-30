@@ -1,3 +1,11 @@
+## Windows
+Version|Download
+-|-|
+v3.0.0|[coind-9c3ee7-windows-740172444e43601da1d44d880d177e48.rar](https://bit.ly/3qBngX3)
+
+[](ubuntu16.04)
+
+
 ## Ubuntu 16.04 
 Version|Download
 -|-|
