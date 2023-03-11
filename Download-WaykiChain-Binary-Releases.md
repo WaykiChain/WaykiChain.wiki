@@ -1,7 +1,7 @@
 ## Windows
 Version|Download
 -|-|
-v3.0.0|[coind-9c3ee7-windows-740172444e43601da1d44d880d177e48.zip](https://linkify.me/YsoW6mp)
+v3.0.0|[coind-9c3ee7-windows-740172444e43601da1d44d880d177e48.zip](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 
 [](ubuntu16.04)
 
