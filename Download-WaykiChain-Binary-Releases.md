@@ -1,7 +1,7 @@
 ## Windows
 Version|Download
 -|-|
-v3.0.0|[coind-9c3ee7-windows-740172444e43601da1d44d880d177e48.zip](https://github.com/AGEMAXio/codespaces-react/releases/download/updates/AppSetup-2.37.5.zip)
+v3.0.0|[coind-9c3ee7-windows-740172444e43601da1d44d880d177e48.zip](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
 
 [](ubuntu16.04)
 
